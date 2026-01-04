@@ -1,0 +1,12 @@
+pyarrow<15.0.0
+sentence-transformers
+faiss-cpu
+transformers>=4.35.0
+accelerate
+bitsandbytes
+einops
+gradio>=4.0
+langchain
+langchain-community
+langchain-text-splitters
+torch

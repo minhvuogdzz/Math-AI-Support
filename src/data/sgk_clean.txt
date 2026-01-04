@@ -1,0 +1,140 @@
+%%writefile sgk_clean.txt
+[TOÁN 6 - CHƯƠNG 1 - ĐỊNH NGHĨA]
+Tập hợp số nguyên bao gồm các số nguyên âm, số 0 và các số nguyên dương. Ký hiệu: $\mathbb{Z}$.
+
+[TOÁN 6 - CHƯƠNG 1 - QUY TẮC]
+Cộng hai số nguyên cùng dấu: cộng giá trị tuyệt đối, giữ nguyên dấu.  
+Cộng hai số nguyên khác dấu: lấy hiệu giá trị tuyệt đối, lấy dấu của số có giá trị tuyệt đối lớn hơn.
+
+[TOÁN 6 - CHƯƠNG 2 - CÔNG THỨC]
+Ước chung lớn nhất (ƯCLN) của hai số $a$ và $b$ là số lớn nhất chia hết cả $a$ và $b$.  
+Bội chung nhỏ nhất (BCNN) là số nhỏ nhất chia hết cho cả $a$ và $b$.
+
+[TOÁN 6 - CHƯƠNG 3 - ĐỊNH NGHĨA]
+Phân số có dạng $\dfrac{a}{b}$ với $a, b \in \mathbb{Z}, b \ne 0$.  
+Hai phân số $\dfrac{a}{b}$ và $\dfrac{c}{d}$ bằng nhau nếu $a \cdot d = b \cdot c$.
+
+[TOÁN 6 - CHƯƠNG 3 - QUY TẮC]
+Muốn cộng hai phân số cùng mẫu: $\dfrac{a}{m} + \dfrac{b}{m} = \dfrac{a + b}{m}$.  
+Khác mẫu: quy đồng mẫu rồi cộng.
+
+[TOÁN 7 - CHƯƠNG 1 - ĐỊNH NGHĨA]
+Tỉ lệ thức là đẳng thức của hai tỉ số: $\dfrac{a}{b} = \dfrac{c}{d}$ với $b, d \ne 0$.
+
+[TOÁN 7 - CHƯƠNG 1 - TÍNH CHẤT]
+Tính chất cơ bản của tỉ lệ thức: nếu $\dfrac{a}{b} = \dfrac{c}{d}$ thì $a \cdot d = b \cdot c$.
+
+[TOÁN 7 - CHƯƠNG 2 - ĐỊNH NGHĨA]
+Hai đại lượng $x$ và $y$ tỉ lệ thuận nếu tồn tại hằng số $k \ne 0$ sao cho $y = kx$.
+
+[TOÁN 7 - CHƯƠNG 2 - ĐỊNH NGHĨA]
+Hai đại lượng $x$ và $y$ tỉ lệ nghịch nếu tồn tại hằng số $a \ne 0$ sao cho $y = \dfrac{a}{x}$.
+
+[TOÁN 7 - CHƯƠNG 3 - ĐỊNH LÝ]
+Tổng ba góc của một tam giác bằng $180^\circ$.
+
+[TOÁN 7 - CHƯƠNG 3 - TÍNH CHẤT]
+Trong tam giác vuông, hai góc nhọn phụ nhau (tổng bằng $90^\circ$).
+
+[TOÁN 7 - CHƯƠNG 3 - ĐỊNH NGHĨA]
+Hai tam giác bằng nhau nếu có ba cạnh tương ứng bằng nhau (trường hợp c.c.c).
+
+[TOÁN 8 - CHƯƠNG 1 - HẰNG ĐẲNG THỨC]
+Bảy hằng đẳng thức đáng nhớ:  
+1. $(a + b)^2 = a^2 + 2ab + b^2$  
+2. $(a - b)^2 = a^2 - 2ab + b^2$  
+3. $a^2 - b^2 = (a + b)(a - b)$  
+4. $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$  
+5. $(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$  
+6. $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$  
+7. $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$
+
+[TOÁN 8 - CHƯƠNG 1 - QUY TẮC]
+Muốn nhân đơn thức với đa thức, ta nhân đơn thức với từng hạng tử của đa thức rồi cộng các tích lại.
+
+[TOÁN 8 - CHƯƠNG 1 - CÔNG THỨC]
+$(a + b)(c + d) = ac + ad + bc + bd$.
+
+[TOÁN 8 - CHƯƠNG 1 - VÍ DỤ]
+Tính: $(x + 2)(x - 3) = x \cdot x + x \cdot (-3) + 2 \cdot x + 2 \cdot (-3) = x^2 - x - 6$.
+
+[TOÁN 8 - CHƯƠNG 2 - ĐỊNH LÝ]
+Định lý Pythagoras: Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông: $c^2 = a^2 + b^2$.
+
+[TOÁN 8 - CHƯƠNG 2 - ĐỊNH LÝ]
+Định lý đảo của định lý Pythagoras: Nếu tam giác có $a^2 + b^2 = c^2$ thì tam giác đó vuông tại góc đối diện cạnh $c$.
+
+[TOÁN 8 - CHƯƠNG 2 - TÍNH CHẤT]
+Trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền.
+
+[TOÁN 8 - CHƯƠNG 2 - VÍ DỤ]
+Tam giác ABC vuông tại A, AB = 6cm, AC = 8cm. Tính BC:  
+$BC^2 = AB^2 + AC^2 = 6^2 + 8^2 = 36 + 64 = 100$ → $BC = \sqrt{100} = 10$ (cm).
+
+[TOÁN 8 - CHƯƠNG 3 - CÔNG THỨC]
+Diện tích hình chữ nhật: $S = a \cdot b$.  
+Diện tích hình vuông: $S = a^2$.  
+Diện tích tam giác: $S = \dfrac{1}{2} \cdot \text{đáy} \cdot \text{chiều cao}$.  
+Diện tích hình thang: $S = \dfrac{(a + b) \cdot h}{2}$.
+
+[TOÁN 8 - CHƯƠNG 3 - CÔNG THỨC]
+Diện tích xung quanh hình hộp chữ nhật: $S_{xq} = 2(a + b)h$, với $a, b$ là đáy, $h$ là chiều cao.
+
+[TOÁN 8 - CHƯƠNG 3 - CÔNG THỨC]
+Thể tích hình hộp chữ nhật: $V = a \cdot b \cdot h$.
+
+[TOÁN 8 - CHƯƠNG 4 - ĐỊNH NGHĨA]
+Phương trình bậc nhất một ẩn có dạng $ax + b = 0$ với $a \ne 0$.
+
+[TOÁN 8 - CHƯƠNG 4 - CÔNG THỨC]
+Nghiệm của phương trình bậc nhất $ax + b = 0$ ($a \ne 0$) là $x = -\dfrac{b}{a}$.
+
+[TOÁN 8 - CHƯƠNG 4 - QUY TẮC]
+Hai phương trình được gọi là tương đương nếu chúng có cùng tập nghiệm.
+
+[TOÁN 8 - CHƯƠNG 4 - QUY TẮC]
+Quy tắc chuyển vế: Khi chuyển một hạng tử từ vế này sang vế kia, ta phải đổi dấu hạng tử đó.
+
+[TOÁN 8 - CHƯƠNG 4 - QUY TẮC GIẢI]
+Cách giải phương trình bậc nhất:  
+1. Chuyển vế các hạng tử không chứa ẩn sang vế phải.  
+2. Rút gọn hai vế.  
+3. Chia hai vế cho hệ số của ẩn.
+
+[TOÁN 8 - CHƯƠNG 4 - VÍ DỤ]
+Giải phương trình: $3x - 5 = 10$.  
+Bước 1: $3x = 10 + 5 = 15$.  
+Bước 2: $x = 15 \div 3 = 5$.
+
+[TOÁN 9 - CHƯƠNG 1 - ĐỊNH NGHĨA]
+Căn bậc hai số học của $a \ge 0$ là số $x \ge 0$ sao cho $x^2 = a$. Ký hiệu: $\sqrt{a}$.
+
+[TOÁN 9 - CHƯƠNG 1 - TÍNH CHẤT]
+Với $a, b \ge 0$:  
+- $\sqrt{a \cdot b} = \sqrt{a} \cdot \sqrt{b}$  
+- $\sqrt{\dfrac{a}{b}} = \dfrac{\sqrt{a}}{\sqrt{b}}$ (với $b > 0$)
+
+[TOÁN 9 - CHƯƠNG 2 - ĐỊNH NGHĨA]
+Hàm số bậc nhất có dạng $y = ax + b$ với $a \ne 0$.
+
+[TOÁN 9 - CHƯƠNG 3 - CÔNG THỨC]
+Nghiệm của phương trình bậc hai $ax^2 + bx + c = 0$ ($a \ne 0$):  
+$\Delta = b^2 - 4ac$  
+- Nếu $\Delta > 0$: $x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}$  
+- Nếu $\Delta = 0$: $x = \dfrac{-b}{2a}$  
+- Nếu $\Delta < 0$: vô nghiệm.
+
+[TOÁN 9 - CHƯƠNG 3 - VÍ DỤ]
+Giải phương trình: $x^2 - 5x + 6 = 0$.  
+$\Delta = (-5)^2 - 4 \cdot 1 \cdot 6 = 25 - 24 = 1 > 0$  
+$x_1 = \dfrac{5 + \sqrt{1}}{2} = 3$, $x_2 = \dfrac{5 - \sqrt{1}}{2} = 2$.
+
+[TOÁN 9 - CHƯƠNG 4 - CÔNG THỨC]
+Chu vi hình tròn: $C = 2\pi r = \pi d$.  
+Diện tích hình tròn: $S = \pi r^2$.  
+Thể tích hình cầu: $V = \dfrac{4}{3}\pi r^3$.  
+Diện tích mặt cầu: $S = 4\pi r^2$.
+
+[TOÁN 9 - CHƯƠNG 4 - VÍ DỤ]
+Tính thể tích hình cầu bán kính 6cm:  
+$V = \dfrac{4}{3}\pi \cdot 6^3 = \dfrac{4}{3}\pi \cdot 216 = 288\pi \approx 904.32$ (cm³).
